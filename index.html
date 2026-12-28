@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OLIVIA</title>
+    <meta name="claude:search" content="Invitación web de cumpleaños infantil con animalitos de la selva: auto con elefante, jirafa y león, cuenta regresiva, carrusel de polaroids, mapa, dress code y confirmación por WhatsApp.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@700&family=Patua+One&family=Playpen+Sans:wght@400;500&family=Snowburst+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PORTADA -->
+    <header class="portada confeti">
+        <div class="banderines" aria-hidden="true"></div>
+        <div class="columna">
+            <p class="edad aparece">1</p>
+            <h1 class="nombre aparece">OLIVIA</h1>
+            <p class="subtitulo aparece">mi primer añito</p>
+            <!-- Tocar el auto lo hace arrancar -->
+            <button class="auto" type="button" aria-label="Hacer andar el auto">
+                <span class="auto-cuerpo">
+                    <img class="bandera" src="./figuras/bandera.webp" alt="">
+                    <img class="auto-img" src="./figuras/auto.webp" alt="Elefante, jirafa y león en un auto verde">
+                    <img class="rueda r1" src="./figuras/rueda-1.webp" alt="">
+                    <img class="rueda r2" src="./figuras/rueda-2.webp" alt="">
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <!-- FOTO + FRASE -->
+    <section class="presentacion">
+        <div class="columna">
+            <div class="polaroid-sola aparece">
+                <div class="polaroid">
+                    <img class="foto" src="./img/foto-1.jpg" alt="Foto de Olivia">
+                </div>
+                <img class="animal leon-chico salta" src="./figuras/leon.webp" alt="León">
+            </div>
+            <h2 class="mini aparece">MI PRIMER AÑITO</h2>
+            <p class="texto aparece">Nuestra pequeña da su primera vuelta al sol y queremos que seas parte de este momento.</p>
+        </div>
+    </section>
+
+    <!-- FECHA + CONTADOR -->
+    <section class="fecha">
+        <div class="columna">
+            <p class="fecha-grande aparece">28<br><i class="cora"></i>Febrero<i class="cora"></i><br>15:30 hs</p>
+            <div class="countdown aparece">
+                <p>Faltan</p>
+                <div id="clock"></div>
+            </div>
+            <a class="boton boton-verde aparece" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cumple%20de%20Olivia&dates=20270228T183000Z/20270228T213000Z&location=Belgrano%201320%2C%20Banfield%2C%20Buenos%20Aires">Agendar</a>
+        </div>
+    </section>
+
+    <!-- DÓNDE -->
+    <section class="donde">
+        <div class="elefante-asoma"><img class="animal elefante salta" src="./figuras/elefante.webp" alt="Elefante"></div>
+        <div class="cebra">
+            <div class="columna">
+                <h2 class="titulo aparece">¿Dónde?</h2>
+                <p class="texto aparece">Te esperamos en<br>Belgrano 1320, Banfield.</p>
+                <a class="boton aparece" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Belgrano%201320%2C%20Banfield%2C%20Buenos%20Aires">Ver mapa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARRUSEL DE POLAROIDS: para sumar o sacar fotos, agregá o borrá un <img> -->
+    <section class="fotos">
+        <div class="banderines" aria-hidden="true"></div>
+        <div class="carrusel" id="carrusel" tabindex="0" role="region" aria-label="Fotos">
+            <img src="./img/foto-1.jpg" alt="Foto 1">
+            <img src="./img/foto-2.jpg" alt="Foto 2">
+            <img src="./img/foto-3.jpg" alt="Foto 3">
+            <img src="./img/foto-4.jpg" alt="Foto 4">
+            <img src="./img/foto-5.jpg" alt="Foto 5">
+        </div>
+    </section>
+
+    <!-- DRESS CODE -->
+    <section class="dresscode confeti">
+        <div class="columna">
+            <img class="animal leon salta" src="./figuras/leon.webp" alt="León">
+            <h2 class="titulo aparece">Dress code</h2>
+            <p class="texto aparece">Si podés y querés, sumá estos colores a tu outfit.</p>
+            <ul class="colores aparece">
+                <li style="background-color:#AE785D"></li>
+                <li style="background-color:#ADCAB1"></li>
+                <li style="background-color:#E9B862"></li>
+                <li style="background-color:#D9E2CC"></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CONFIRMAR -->
+    <section class="venis">
+        <svg class="nube" viewBox="0 0 535 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55Q16 57 32 64Q70 14 145 14Q195 16 237 44Q300 0 395 0Q470 2 535 38V71H0Z"/></svg>
+        <div class="venis-fondo">
+            <div class="columna">
+                <h2 class="titulo aparece">¿Venís?</h2>
+                <p class="texto aparece">Confirmá asistencia con mis papis antes del 12.01.2027</p>
+                <a class="boton aparece" target="_blank" rel="noopener" href="https://wa.me/5491176192639?text=%C2%A1Hola%21%20Confirmo%20mi%20asistencia%20al%20cumple%20de%20Olivia%20%F0%9F%8E%89">Confirmar</a>
+            </div>
+        </div>
+        <svg class="nube" viewBox="0 0 535 96" preserveAspectRatio="none" aria-hidden="true"><path d="M0-1H535V45Q480 95 425 95Q350 92 285 30Q240 62 205 62Q150 60 105 17Q55 55 0 60Z"/></svg>
+    </section>
+
+    <!-- CIERRE -->
+    <section class="cierre">
+        <div class="columna">
+            <h2 class="titulo aparece">Te esperamos</h2>
+            <div class="polaroid-sola aparece">
+                <div class="polaroid">
+                    <img class="foto" src="./img/foto-1.jpg" alt="Foto de Olivia">
+                </div>
+                <img class="animal jirafa salta" src="./figuras/jirafa.webp" alt="Jirafa">
+                <img class="animal leon-chico salta" src="./figuras/leon.webp" alt="León">
+            </div>
+            <p class="nombre nombre-grande aparece">OLIVIA</p>
+        </div>
+    </section>
+
+    <!-- PIE -->
+    <footer>
+        <svg class="nube" viewBox="0 0 535 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55Q16 57 32 64Q70 14 145 14Q195 16 237 44Q300 0 395 0Q470 2 535 38V71H0Z"/></svg>
+        <div class="pie">
+            <img src="./figuras/logo.svg" alt="Voy! invitaciones web">
+            <p>Hecho con &hearts;<br>&#169; <b>VOY!</b>, invitaciones web.<br>Todos los derechos reservados.</p>
+            <ul>
+                <li><a target="_blank" rel="noopener" href="https://www.instagram.com/voyinvitacionesweb/" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a></li>
+                <li><a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=100092759319773&sk=grid" aria-label="Facebook"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M12.6 21v-7.5M10 13.5h5M15.4 7.6h-1.2c-1.1 0-1.6.7-1.6 1.7v4.2"/></svg></a></li>
+                <li><a href="mailto:voy.invitacionesweb@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="2.8" y="5" width="18.4" height="14" rx="2.5"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg></a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- MÚSICA -->
+    <audio id="myAudio" preload="none">
+        <source src="./FCMELODICO.mp3" type="audio/mpeg">
+    </audio>
+    <button id="playPauseBtn" class="play" type="button" aria-label="Música">
+        <svg viewBox="0 0 24 24"><path d="M9 17.500V5.500l10-2v12"/><ellipse cx="6.5" cy="17.5" rx="2.6" ry="2.1"/><ellipse cx="16.5" cy="15.5" rx="2.6" ry="2.1"/></svg>
+    </button>
+
+    <script src="./countdown.js"></script>
+    <script src="./carrusel.js"></script>
+    <script src="./animaciones.js"></script>
+    <script src="./reproductor.js"></script>
+</body>
+</html>
