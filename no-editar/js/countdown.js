@@ -12,8 +12,7 @@ const getRemainTime = deadline => {
 
 const countdown = (deadline, elem, finalMessage) => {
     const el = document.getElementById(elem);
-    el.classList.add('con-tiempo');
-    el.innerHTML = ['días', 'horas', 'min', 'seg']
+    el.innerHTML = ['días', 'hs', 'min', 'seg']
         .map(t => `<div class="unidad"><b>0</b><small>${t}</small></div>`).join('');
     const numeros = el.querySelectorAll('b');
     let timer;
@@ -23,7 +22,6 @@ const countdown = (deadline, elem, finalMessage) => {
         if (t.remainTime <= 0) {
             clearInterval(timer);
             el.previousElementSibling.style.display = 'none'; // oculta "Faltan"
-            el.classList.remove('con-tiempo');
             el.innerHTML = `<p class="llego">${finalMessage}</p>`;
             return;
         }
@@ -35,5 +33,5 @@ const countdown = (deadline, elem, finalMessage) => {
     actualizar();
 };
 
-// Fecha y hora de la fiesta: mes en inglés (jan, feb, mar, apr, may, jun, jul, aug, sep, oct, nov, dec)
-countdown('feb 28 2027 15:30:00 GMT-0300', 'clock', '¡Llegó el día!');
+// La fecha y la hora salen de datos.js
+countdown(FIESTA, 'clock', '¡Llegó el día!');

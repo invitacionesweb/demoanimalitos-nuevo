@@ -1,8 +1,13 @@
 // Carrusel de polaroids: gira solo, se arrastra con el dedo y no termina nunca.
-// Las fotos se cambian en index.html, dentro de <div id="carrusel">.
+// Usa editable/foto-1.jpg, foto-2.jpg... La cantidad está en datos.js.
 (() => {
     const caja = document.getElementById('carrusel');
-    const fotos = [...caja.querySelectorAll('img')];
+    const fotos = Array.from({ length: DATOS.fotosCarrusel }, (_, i) => {
+        const f = new Image();
+        f.src = `./editable/foto-${i + 1}.jpg`;
+        f.alt = `Foto ${i + 1}`;
+        return f;
+    });
     if (!fotos.length) return;
 
     // Con pocas fotos se repiten, para que siempre haya una a cada lado

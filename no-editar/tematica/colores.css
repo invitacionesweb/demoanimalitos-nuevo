@@ -1,0 +1,6 @@
+/* Colores de la temática (safari) */
+:root {
+    --color-1: #8DA08C;  /* principal: textos, números, botones, Recuerdos y ¿Venís? */
+    --color-2: #A28870;  /* secundario: fecha y Faltan */
+    --color-3: #C09877;  /* pie y ¿Dónde? (detrás de la textura) */
+}

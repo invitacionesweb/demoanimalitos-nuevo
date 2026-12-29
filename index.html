@@ -3,32 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OLIVIA</title>
-    <meta name="claude:search" content="Invitación web de cumpleaños infantil con animalitos de la selva: auto con elefante, jirafa y león, cuenta regresiva, carrusel de polaroids, mapa, dress code y confirmación por WhatsApp.">
+    <!-- Este título es lo que se ve al compartir el link: cambialo a mano -->
+    <title>Lautaro</title>
+    <meta name="claude:search" content="Modelo Tutti: invitación web de cumpleaños infantil de safari, con cuenta regresiva, carrusel de polaroids, mapa, dress code y formulario de asistencia.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@700&family=Patua+One&family=Playpen+Sans:wght@400;500&family=Snowburst+One&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@400;500&family=Snowburst+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./no-editar/tematica/colores.css">
+    <link rel="stylesheet" href="./no-editar/style.css">
+    <script>document.documentElement.classList.add('con-js')</script>
 </head>
 <body>
 
     <!-- PORTADA -->
-    <header class="portada confeti">
-        <div class="banderines" aria-hidden="true"></div>
-        <div class="columna">
-            <p class="edad aparece">1</p>
-            <h1 class="nombre aparece">OLIVIA</h1>
-            <p class="subtitulo aparece">mi primer añito</p>
-            <!-- Tocar el auto lo hace arrancar -->
-            <button class="auto" type="button" aria-label="Hacer andar el auto">
-                <span class="auto-cuerpo">
-                    <img class="bandera" src="./figuras/bandera.webp" alt="">
-                    <img class="auto-img" src="./figuras/auto.webp" alt="Elefante, jirafa y león en un auto verde">
-                    <img class="rueda r1" src="./figuras/rueda-1.webp" alt="">
-                    <img class="rueda r2" src="./figuras/rueda-2.webp" alt="">
-                </span>
-            </button>
-        </div>
+    <header class="portada">
+        <picture>
+            <source media="(min-width: 768px)" srcset="./no-editar/tematica/fondo-desktop.png">
+            <img class="portada-fondo" src="./no-editar/tematica/fondo-mobile.png" alt="">
+        </picture>
+        <h1 class="portada-nombre aparece"><img src="./editable/nombre.png" alt=""></h1>
     </header>
 
     <!-- FOTO + FRASE -->
@@ -36,63 +29,63 @@
         <div class="columna">
             <div class="polaroid-sola aparece">
                 <div class="polaroid">
-                    <img class="foto" src="./img/foto-1.jpg" alt="Foto de Olivia">
+                    <img class="foto" src="./editable/foto-inicio.jpg" alt="">
                 </div>
-                <img class="animal leon-chico salta" src="./figuras/leon.webp" alt="León">
+                <img class="animal personaje-esquina salta" src="./no-editar/tematica/personaje-1.png" alt="">
             </div>
-            <h2 class="mini aparece">MI PRIMER AÑITO</h2>
-            <p class="texto aparece">Nuestra pequeña da su primera vuelta al sol y queremos que seas parte de este momento.</p>
+            <h2 class="mini aparece mayus" data-dato="fraseEdad"></h2>
+            <p class="texto aparece" data-dato="frase"></p>
         </div>
     </section>
 
     <!-- FECHA + CONTADOR -->
     <section class="fecha">
         <div class="columna">
-            <p class="fecha-grande aparece">28<br><i class="cora"></i>Febrero<i class="cora"></i><br>15:30 hs</p>
+            <p class="fecha-grande aparece"><span data-dato="dia"></span><br><i class="cora"></i><span data-dato="mes"></span><i class="cora"></i><br><span data-dato="hora"></span> hs</p>
+            <img class="animal personaje-fecha salta" src="./no-editar/tematica/personaje-3.png" alt="">
             <div class="countdown aparece">
-                <p>Faltan</p>
+                <p>Faltan:</p>
                 <div id="clock"></div>
             </div>
-            <a class="boton boton-verde aparece" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cumple%20de%20Olivia&dates=20270228T183000Z/20270228T213000Z&location=Belgrano%201320%2C%20Banfield%2C%20Buenos%20Aires">Agendar</a>
         </div>
     </section>
 
     <!-- DÓNDE -->
     <section class="donde">
-        <div class="elefante-asoma"><img class="animal elefante salta" src="./figuras/elefante.webp" alt="Elefante"></div>
-        <div class="cebra">
+        <div class="asoma"><img class="animal personaje-borde salta" src="./no-editar/tematica/personaje-2.png" alt=""></div>
+        <div class="donde-fondo">
             <div class="columna">
                 <h2 class="titulo aparece">¿Dónde?</h2>
-                <p class="texto aparece">Te esperamos en<br>Belgrano 1320, Banfield.</p>
-                <a class="boton aparece" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Belgrano%201320%2C%20Banfield%2C%20Buenos%20Aires">Ver mapa</a>
+                <p class="texto aparece">Te esperamos en<br><span data-dato="lugar"></span></p>
+                <a class="boton aparece" target="_blank" rel="noopener" href="#" data-link="mapa">Ver mapa</a>
             </div>
         </div>
     </section>
 
-    <!-- CARRUSEL DE POLAROIDS: para sumar o sacar fotos, agregá o borrá un <img> -->
+    <!-- CARRUSEL: usa foto-1.jpg, foto-2.jpg... La cantidad se pone en datos.js -->
     <section class="fotos">
-        <div class="banderines" aria-hidden="true"></div>
-        <div class="carrusel" id="carrusel" tabindex="0" role="region" aria-label="Fotos">
-            <img src="./img/foto-1.jpg" alt="Foto 1">
-            <img src="./img/foto-2.jpg" alt="Foto 2">
-            <img src="./img/foto-3.jpg" alt="Foto 3">
-            <img src="./img/foto-4.jpg" alt="Foto 4">
-            <img src="./img/foto-5.jpg" alt="Foto 5">
-        </div>
+        <div class="carrusel" id="carrusel" tabindex="0" role="region" aria-label="Fotos"></div>
     </section>
+
+    <!-- ACLARACIÓN: para sumar otra, copiá desde <div> hasta </div> y pegalo abajo.
+         - Color del fondo: color-1, color-2 o color-3.
+         - Los botones son opcionales: podés dejar uno, varios o ninguno.
+         - El link de cada botón va entre las comillas de href. -->
+    <div class="aclaracion color-1">
+        <h2>Recuerdos</h2>
+        <p>No nos queremos perder de nada...</p>
+        <a class="boton" target="_blank" href="https://drive.google.com/">Subí tus fotos</a>
+        <a class="boton" target="_blank" href="https://www.instagram.com/">Subí una story</a>
+    </div>
+    <!-- FIN DE LA ACLARACIÓN -->
 
     <!-- DRESS CODE -->
     <section class="dresscode confeti">
         <div class="columna">
-            <img class="animal leon salta" src="./figuras/leon.webp" alt="León">
+            <img class="animal personaje-centro salta" src="./no-editar/tematica/personaje-1.png" alt="">
             <h2 class="titulo aparece">Dress code</h2>
             <p class="texto aparece">Si podés y querés, sumá estos colores a tu outfit.</p>
-            <ul class="colores aparece">
-                <li style="background-color:#AE785D"></li>
-                <li style="background-color:#ADCAB1"></li>
-                <li style="background-color:#E9B862"></li>
-                <li style="background-color:#D9E2CC"></li>
-            </ul>
+            <ul class="colores aparece"></ul>
         </div>
     </section>
 
@@ -102,8 +95,21 @@
         <div class="venis-fondo">
             <div class="columna">
                 <h2 class="titulo aparece">¿Venís?</h2>
-                <p class="texto aparece">Confirmá asistencia con mis papis antes del 12.01.2027</p>
-                <a class="boton aparece" target="_blank" rel="noopener" href="https://wa.me/5491176192639?text=%C2%A1Hola%21%20Confirmo%20mi%20asistencia%20al%20cumple%20de%20Olivia%20%F0%9F%8E%89">Confirmar</a>
+                <p class="texto aparece">Confirmá asistencia con <span data-dato="confirmarCon"></span> antes del <span data-dato="confirmarAntes"></span></p>
+                <!-- Al enviar se abre WhatsApp (el número va en editable/datos.js) con todo escrito -->
+                <form class="formulario" id="asistencia">
+                    <label class="aparece">Nombre y apellido
+                        <input name="nombre" type="text" autocomplete="name" maxlength="80" required>
+                    </label>
+                    <label class="aparece">¿Con cuántas personas asistís?
+                        <input name="personas" type="number" inputmode="numeric" min="0" max="30" step="1" required>
+                    </label>
+                    <label class="aparece"><span>Dejale un mensaje a <span data-dato="nombrePila"></span></span>
+                        <textarea name="mensaje" rows="3" maxlength="500"></textarea>
+                    </label>
+                    <button class="boton aparece" type="submit">Enviar</button>
+                    <p class="aviso" role="status"></p>
+                </form>
             </div>
         </div>
         <svg class="nube" viewBox="0 0 535 96" preserveAspectRatio="none" aria-hidden="true"><path d="M0-1H535V45Q480 95 425 95Q350 92 285 30Q240 62 205 62Q150 60 105 17Q55 55 0 60Z"/></svg>
@@ -115,12 +121,12 @@
             <h2 class="titulo aparece">Te esperamos</h2>
             <div class="polaroid-sola aparece">
                 <div class="polaroid">
-                    <img class="foto" src="./img/foto-1.jpg" alt="Foto de Olivia">
+                    <img class="foto" src="./editable/foto-final.jpg" alt="">
                 </div>
-                <img class="animal jirafa salta" src="./figuras/jirafa.webp" alt="Jirafa">
-                <img class="animal leon-chico salta" src="./figuras/leon.webp" alt="León">
+                <img class="animal personaje-arriba salta" src="./no-editar/tematica/personaje-3.png" alt="">
+                <img class="animal personaje-esquina salta" src="./no-editar/tematica/personaje-1.png" alt="">
             </div>
-            <p class="nombre nombre-grande aparece">OLIVIA</p>
+            <div class="nombre-final aparece"><img src="./editable/nombre-final.png" alt=""></div>
         </div>
     </section>
 
@@ -128,27 +134,27 @@
     <footer>
         <svg class="nube" viewBox="0 0 535 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55Q16 57 32 64Q70 14 145 14Q195 16 237 44Q300 0 395 0Q470 2 535 38V71H0Z"/></svg>
         <div class="pie">
-            <img src="./figuras/logo.svg" alt="Voy! invitaciones web">
+            <img src="./no-editar/figuras/logo.svg" alt="Voy! invitaciones web">
             <p>Hecho con &hearts;<br>&#169; <b>VOY!</b>, invitaciones web.<br>Todos los derechos reservados.</p>
             <ul>
                 <li><a target="_blank" rel="noopener" href="https://www.instagram.com/voyinvitacionesweb/" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a></li>
-                <li><a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=100092759319773&sk=grid" aria-label="Facebook"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M12.6 21v-7.5M10 13.5h5M15.4 7.6h-1.2c-1.1 0-1.6.7-1.6 1.7v4.2"/></svg></a></li>
-                <li><a href="mailto:voy.invitacionesweb@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="2.8" y="5" width="18.4" height="14" rx="2.5"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg></a></li>
+                <li><a target="_blank" rel="noopener" href="https://wa.me/5491162047926" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3.2 20.8l1.3-4.6a9 9 0 1 1 3.4 3.3z"/><path d="M9.1 7.6c-.9.5-1.300 1.400-1 2.500.8 2.900 2.900 5 5.800 5.800 1.100.300 2-.100 2.500-1l-.1-.8-1.900-.9-1 1c-1.500-.6-2.600-1.700-3.200-3.200l1-1-.9-1.900z"/></svg></a></li>
             </ul>
         </div>
     </footer>
 
     <!-- MÚSICA -->
     <audio id="myAudio" preload="none">
-        <source src="./FCMELODICO.mp3" type="audio/mpeg">
     </audio>
     <button id="playPauseBtn" class="play" type="button" aria-label="Música">
         <svg viewBox="0 0 24 24"><path d="M9 17.500V5.500l10-2v12"/><ellipse cx="6.5" cy="17.5" rx="2.6" ry="2.1"/><ellipse cx="16.5" cy="15.5" rx="2.6" ry="2.1"/></svg>
     </button>
 
-    <script src="./countdown.js"></script>
-    <script src="./carrusel.js"></script>
-    <script src="./animaciones.js"></script>
-    <script src="./reproductor.js"></script>
+    <script src="./editable/datos.js"></script>
+    <script src="./no-editar/js/completar.js"></script>
+    <script src="./no-editar/js/countdown.js"></script>
+    <script src="./no-editar/js/carrusel.js"></script>
+    <script src="./no-editar/js/animaciones.js"></script>
+    <script src="./no-editar/js/reproductor.js"></script>
 </body>
 </html>
